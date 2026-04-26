@@ -13,7 +13,7 @@ A RESTful API built with Laravel 13 and Sanctum authentication.
 - Laravel 13
 - PHP
 - Sanctum
-- SQLite
+- MySQL
 
 ## Endpoints
 - POST /api/register
